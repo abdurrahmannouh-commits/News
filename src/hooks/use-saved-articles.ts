@@ -1,6 +1,6 @@
 'use client';
 
-import {
+import React, {
   createContext,
   useContext,
   useState,
@@ -72,19 +72,15 @@ export function SavedArticlesProvider({ children }: { children: ReactNode }) {
     [savedArticleIds]
   );
 
-  return (
-    <SavedArticlesContext.Provider
-      value={{
-        savedArticleIds,
-        addArticle,
-        removeArticle,
-        isArticleSaved,
-        isLoading,
-      }}
-    >
-      {children}
-    </SavedArticlesContext.Provider>
-  );
+  const value = {
+    savedArticleIds,
+    addArticle,
+    removeArticle,
+    isArticleSaved,
+    isLoading,
+  };
+
+  return React.createElement(SavedArticlesContext.Provider, { value }, children);
 }
 
 export function useSavedArticles() {
