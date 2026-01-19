@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "An abstract representation of quantum computing concepts.",
+      "imageUrl": "https://images.unsplash.com/photo-1678527973176-e53c88287c7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxxdWFudHVtJTIwY29tcHV0aW5nfGVufDB8fHx8MTc2ODczMTU4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quantum computing"
+    },
+    {
+      "id": "2",
+      "description": "Digital currency symbols on a dark background.",
+      "imageUrl": "https://images.unsplash.com/photo-1660139099083-03e0777ac6a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWdpdGFsJTIwY3VycmVuY3l8ZW58MHx8fHwxNzY4NzgyOTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital currency"
+    },
+    {
+      "id": "3",
+      "description": "An artistic illustration of neural networks and brain connections.",
+      "imageUrl": "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxuZXVyYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc2ODcwMDU4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network"
+    },
+    {
+      "id": "4",
+      "description": "A close-up of a vinyl record on a turntable.",
+      "imageUrl": "https://images.unsplash.com/photo-1669801158950-f663cf15298c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aW55bCUyMHJlY29yZHxlbnwwfHx8fDE3Njg3MTQzNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vinyl record"
+    },
+    {
+      "id": "5",
+      "description": "Cargo ships and containers at a busy port.",
+      "imageUrl": "https://images.unsplash.com/photo-1670121180530-cfcba4438038?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJnbyUyMHNoaXBzfGVufDB8fHx8MTc2ODc4MjkzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cargo ships"
+    },
+    {
+      "id": "6",
+      "description": "Abstract digital art with flowing colors and shapes.",
+      "imageUrl": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWdpdGFsJTIwYXJ0fGVufDB8fHx8MTc2ODc2ODA2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital art"
+    }
+  ]
 }
